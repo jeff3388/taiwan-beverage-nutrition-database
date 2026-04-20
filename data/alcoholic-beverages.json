@@ -1,0 +1,104 @@
+{
+  "_meta": {
+    "title": "台灣常見酒精飲料熱量資料庫",
+    "description": "台灣市場常見酒精飲料的熱量、酒精含量與體重影響",
+    "version": "1.0.0",
+    "last_updated": "2026-04-17",
+    "alcohol_calorie_note": "酒精熱量：7 kcal/g，比碳水化合物（4 kcal/g）高，比脂肪（9 kcal/g）略低",
+    "metabolism_note": "酒精優先代謝，在身體處理酒精期間，脂肪氧化幾乎完全停止。這是飲酒阻礙減重的核心機制",
+    "data_basis": "衛福部食藥署 TFND；國際標準酒精熱量換算"
+  },
+  "beverages": [
+    {
+      "id": "alc_001",
+      "name_zh": "台灣啤酒（Taiwan Beer）",
+      "typical_volume_ml": 330,
+      "alcohol_percent": 5,
+      "alcohol_g": 13,
+      "sugar_g": "約 10",
+      "calories_kcal": "約 148",
+      "calories_breakdown": "酒精 91 kcal + 碳水化合物 57 kcal",
+      "taiwan_context": "台灣啤酒是台灣最高銷量酒精飲料，聚餐文化中幾乎無處不在。一瓶 330ml 台灣啤酒約等於半碗白飯的熱量"
+    },
+    {
+      "id": "alc_002",
+      "name_zh": "精釀啤酒（Craft Beer，高酒精度）",
+      "typical_volume_ml": 330,
+      "alcohol_percent_range": "6–10",
+      "calories_kcal_range": "180–280",
+      "note": "酒精度每增加 1%，每 330ml 額外增加約 18 kcal",
+      "taiwan_context": "台灣精釀啤酒市場近年快速成長，但高酒精度精釀啤酒熱量比普通啤酒高 30–90%，飲用者常低估其熱量"
+    },
+    {
+      "id": "alc_003",
+      "name_zh": "紅酒/白葡萄酒",
+      "typical_volume_ml": 150,
+      "alcohol_percent": "12–14",
+      "calories_kcal_range": "120–140",
+      "resveratrol_note": "紅酒含白藜蘆醇（Resveratrol），但研究中有益劑量遠超日常飲酒量，不宜以「健康理由」增加飲用量",
+      "evidence_grade": "C（白藜蘆醇心血管效益在正常飲酒量下尚未有強烈人體 RCT 支持）",
+      "taiwan_context": "台灣葡萄酒消費量增加，「一杯紅酒對心臟有益」的觀念廣泛流傳但科學基礎薄弱，且需與酒精的其他健康風險（肝臟、癌症）一起評估"
+    },
+    {
+      "id": "alc_004",
+      "name_zh": "金門高粱酒（58度）",
+      "typical_volume_ml": 50,
+      "alcohol_percent": 58,
+      "calories_kcal": "約 165",
+      "carbohydrates_g": "0",
+      "note": "純蒸餾酒無糖，熱量全來自酒精。但酒精對脂肪代謝的抑制作用不因無糖而消失",
+      "taiwan_context": "金門高粱是台灣最具代表性的烈酒，也是台灣軍公教聚餐文化的象徵。一小杯（50ml）58 度高粱 = 一瓶啤酒的熱量"
+    },
+    {
+      "id": "alc_005",
+      "name_zh": "台灣米酒（料理米酒，19.5度）",
+      "typical_volume_ml": 50,
+      "alcohol_percent": 19.5,
+      "calories_kcal": "約 55",
+      "note": "料理用米酒（非飲用）鈉含量極高（加鹽防止非法飲用），烹飪後大部分酒精揮發",
+      "taiwan_context": "台灣料理大量使用米酒（薑母鴨、麻油雞、三杯料理），烹飪後酒精熱量因揮發而降低，但鈉仍殘留在菜餚中"
+    },
+    {
+      "id": "alc_006",
+      "name_zh": "調酒（預調雞尾酒、水果氣泡酒）",
+      "typical_volume_ml": 330,
+      "alcohol_percent_range": "4–8",
+      "sugar_g_range": "20–40",
+      "calories_kcal_range": "150–250",
+      "warning": "調酒通常同時含高酒精和高糖，是「空熱量（Empty Calories）」密度最高的飲品類型",
+      "taiwan_context": "台灣超商預調酒（如 Hard Seltzer、Taiwan Beer 調酒系列）近年大量推出，熱量不低且口感甜，容易飲用過量"
+    }
+  ],
+  "weight_management_context": {
+    "title": "酒精與減重的關鍵關係",
+    "mechanisms": [
+      {
+        "mechanism": "代謝優先性",
+        "explanation": "身體將酒精視為毒素，優先代謝。在酒精代謝期間（約每 1 標準飲品需 1 小時），脂肪氧化下降 70–80%",
+        "evidence_grade": "A",
+        "pmid": "10997847"
+      },
+      {
+        "mechanism": "食慾刺激",
+        "explanation": "酒精降低前額葉抑制，增加對高脂肪、高鈉食物的食慾（「下酒菜效應」）",
+        "evidence_grade": "B",
+        "taiwan_context": "台灣下酒文化搭配鹽酥雞、炸物，一次飲酒聚餐總熱量可輕易超過 2,000 kcal"
+      },
+      {
+        "mechanism": "睡眠品質破壞",
+        "explanation": "酒精雖縮短入睡時間，但破壞 REM 睡眠，降低隔日瘦素水平，增加飢餓感",
+        "evidence_grade": "B",
+        "pmid": "20865158"
+      }
+    ],
+    "taiwan_standard_drink": {
+      "definition": "1 標準飲品 = 10g 純酒精（台灣衛福部定義）",
+      "examples": [
+        "台灣啤酒 330ml（5%）= 約 1.3 標準飲品",
+        "葡萄酒 150ml（13%）= 約 1.5 標準飲品",
+        "高粱 50ml（58%）= 約 2.3 標準飲品"
+      ],
+      "recommended_limit": "男性 ≤ 2 標準飲品/天，女性 ≤ 1 標準飲品/天（台灣衛福部建議）"
+    }
+  }
+}

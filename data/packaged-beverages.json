@@ -1,0 +1,121 @@
+{
+  "_meta": {
+    "title": "台灣市售包裝飲料營養資料庫",
+    "description": "台灣常見包裝飲料類別的典型含糖量、熱量與健康特性",
+    "version": "1.0.0",
+    "last_updated": "2026-04-17",
+    "important_note": "本資料庫以飲料類別為單位，非特定品牌產品數值。類別內的差異由配方決定，精確數值請查看包裝標示",
+    "data_basis": [
+      "衛福部食藥署 TFND 第八版",
+      "食品安全衛生管理法（強制標示規定）",
+      "台灣衛生局飲料市場抽樣調查（2022–2023）"
+    ]
+  },
+  "categories": [
+    {
+      "id": "bev_001",
+      "category": "無糖包裝茶（綠茶/烏龍/紅茶）",
+      "sugar_g_per_500ml": "0",
+      "calories_kcal_per_500ml": "0–5",
+      "egcg_mg_per_500ml_typical": "30–80",
+      "health_rating": "最佳選擇",
+      "health_notes": "零糖、零熱量，含茶多酚（EGCG）；現泡茶 EGCG 含量遠高於瓶裝茶",
+      "taiwan_context": "台灣是全球無糖包裝茶市場最成熟的地區，統一、泰山、悅氏、光泉等品牌選擇豐富。選擇「完全無糖」（非「微糖」）標示的產品"
+    },
+    {
+      "id": "bev_002",
+      "category": "微糖/低糖包裝茶",
+      "sugar_g_per_500ml_range": "8–15",
+      "calories_kcal_per_500ml_range": "32–60",
+      "health_rating": "尚可",
+      "health_notes": "糖量約為含糖飲料的 1/4，仍含添加糖，不應等同於無糖茶",
+      "taiwan_context": "「微糖」在台灣無統一標準，各品牌定義不同（通常約 5–15g 糖/500ml）。若追求零糖，需選擇標示為「0g 糖」的產品"
+    },
+    {
+      "id": "bev_003",
+      "category": "100% 純果汁（柳橙、蘋果、葡萄）",
+      "sugar_g_per_250ml_range": "22–32",
+      "calories_kcal_per_250ml_range": "100–135",
+      "sugar_type": "天然果糖（非添加糖）",
+      "fiber_g": "0（榨汁後纖維幾乎全部去除）",
+      "health_notes": "雖為天然果糖，但去除纖維後升血糖速度幾乎等同液態糖。WHO 建議 100% 果汁每日 ≤ 150ml（一小杯）",
+      "evidence_grade": "B",
+      "pmid": "23966427",
+      "taiwan_context": "台灣市場「100% 果汁」標示混亂，需確認是否為「完全不加水、不加糖」的純果汁。許多「果汁飲料」實際果汁含量 ≤ 10%"
+    },
+    {
+      "id": "bev_004",
+      "category": "運動飲料（電解質飲料）",
+      "representative": "寶礦力、舒跑、水動樂",
+      "sugar_g_per_600ml_range": "30–40",
+      "calories_kcal_per_600ml_range": "120–160",
+      "sodium_mg_per_600ml_range": "200–500",
+      "potassium_mg_per_600ml_range": "100–250",
+      "appropriate_use": "持續運動 ≥ 60 分鐘的中高強度訓練後補充電解質",
+      "inappropriate_use": "日常補水、辦公室飲用、輕度活動",
+      "health_notes": "運動飲料的糖和鈉設計為運動中快速補充能量，非日常飲品。無運動需求時飲用等同飲用含糖飲料",
+      "taiwan_context": "台灣運動飲料常被作為日常飲料，便利商店熱銷，但對非運動狀態的人提供不必要的糖分攝取"
+    },
+    {
+      "id": "bev_005",
+      "category": "能量飲料",
+      "representative": "Red Bull（250ml）、Monster（355ml）",
+      "sugar_g_per_250ml": "27",
+      "calories_kcal_per_250ml": "112",
+      "caffeine_mg_per_250ml": "80",
+      "other_ingredients": "牛磺酸（Taurine）1000mg、B 群維生素",
+      "health_concerns": [
+        "單罐咖啡因約 80mg（與一杯咖啡相近），但含高糖",
+        "多罐組合可導致咖啡因過量（> 400mg/day）",
+        "與酒精混飲（伏特加 + Red Bull）可能掩蓋酒醉感覺，增加過量飲酒風險"
+      ],
+      "evidence_grade": "B",
+      "taiwan_context": "台灣能量飲料市場近年快速成長，高中生和大學生是主要消費群。台灣食藥署對能量飲料咖啡因無特別上限標示規定，需消費者自行注意"
+    },
+    {
+      "id": "bev_006",
+      "category": "包裝豆漿",
+      "subcategories": [
+        {
+          "name": "無糖豆漿（300–500ml）",
+          "sugar_g": "0–2",
+          "calories_kcal": "90–150",
+          "protein_g": "9–15",
+          "health_rating": "優質",
+          "taiwan_context": "台灣本地豆漿品牌（義美、統一）無糖版是優質蛋白質來源，每瓶約 10–15g 蛋白質"
+        },
+        {
+          "name": "含糖豆漿（300ml）",
+          "sugar_g_range": "12–20",
+          "calories_kcal_range": "140–200",
+          "health_rating": "尚可",
+          "taiwan_context": "早餐店甜豆漿含糖量約 25–35g（現調），熱量顯著高於包裝無糖豆漿"
+        }
+      ]
+    },
+    {
+      "id": "bev_007",
+      "category": "乳酸菌飲料",
+      "representative": "養樂多、優多",
+      "sugar_g_per_bottle_100ml": "16–18",
+      "calories_kcal_per_bottle": "70–80",
+      "live_bacteria_cfu": "10⁸ CFU/瓶",
+      "probiotic_strain": "Lactobacillus casei Shirota（養樂多特有菌株）",
+      "health_notes": "含活性益生菌，但糖含量不低。每日 1 瓶為益生菌補充；若以益生菌為目的，優格是更低糖的替代選項",
+      "evidence_grade": "B",
+      "pmid": "15120696",
+      "taiwan_context": "養樂多在台灣有 60 年歷史，是台灣人最熟悉的益生菌飲品。台灣版養樂多較日本版糖量略高，有推出 Light 版本（糖量減少 50%）"
+    },
+    {
+      "id": "bev_008",
+      "category": "椰子水",
+      "sugar_g_per_330ml_range": "14–18",
+      "calories_kcal_per_330ml_range": "60–80",
+      "potassium_mg_per_330ml_range": "500–600",
+      "sodium_mg_per_330ml": "约 30–50",
+      "health_notes": "天然電解質飲料，鉀含量豐富，適合輕度運動後補充。但糖含量不低，非「零熱量」飲品",
+      "common_misconception": "椰子水不是無糖飲品，每罐含約 60–80 kcal，不應無限飲用",
+      "taiwan_context": "新鮮椰子在台灣是夏季常見飲品，市售包裝椰子水（部分加糖）差異大，需查看標示"
+    }
+  ]
+}

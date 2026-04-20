@@ -1,0 +1,92 @@
+{
+  "_meta": {
+    "title": "台灣咖啡飲品營養資料庫",
+    "description": "超商現煮咖啡、咖啡館飲品的含糖量、咖啡因與熱量",
+    "version": "1.0.0",
+    "last_updated": "2026-04-17",
+    "caffeine_safety": "健康成人每日咖啡因上限：400mg；懷孕婦女：200mg（EFSA 建議）",
+    "data_basis": [
+      "衛福部食藥署 TFND",
+      "各超商官方公開資訊（以類別範圍呈現）",
+      "Poole R et al. (2017) BMJ 359:j5024. PMID: 29167323（咖啡健康研究 Meta-analysis）"
+    ]
+  },
+  "coffee_types": [
+    {
+      "id": "cof_001",
+      "type": "美式黑咖啡（無糖）",
+      "size_ml": 240,
+      "sugar_g": "0",
+      "calories_kcal": "5–15",
+      "caffeine_mg_range": "100–180",
+      "health_rating": "最佳",
+      "health_notes": "Meta-analysis（n > 200 萬人）顯示每日 3–5 杯黑咖啡與全因死亡率下降相關（PMID: 29167323）。效果主要來自咖啡因以外的多酚類化合物",
+      "evidence_grade": "B",
+      "pmid": "29167323",
+      "taiwan_context": "超商美式咖啡（7-11 City Café、全家 Let's Café 等）是台灣性價比最高的咖啡選項，每杯約 25–55 元。加糖包或奶精後健康優勢大幅消失"
+    },
+    {
+      "id": "cof_002",
+      "type": "拿鐵（Latte）—加糖版",
+      "size_ml_medium": 350,
+      "sugar_g_range": "12–20",
+      "calories_kcal_range": "150–220",
+      "caffeine_mg_range": "90–130",
+      "fat_g_range": "6–10",
+      "health_rating": "尚可（偶爾）",
+      "health_notes": "牛奶提供鈣質和蛋白質（約 8–10g），但含糖版額外糖分不低",
+      "healthier_option": "要求「無糖」或「少糖」拿鐵，熱量可降至 120–150 kcal",
+      "taiwan_context": "台灣咖啡連鎖（星巴克、路易莎、85度C）的拿鐵預設通常含糖，需主動指定無糖。超商現煮拿鐵默認可自行選擇加或不加糖包"
+    },
+    {
+      "id": "cof_003",
+      "type": "卡布奇諾（Cappuccino）—無糖",
+      "size_ml": 240,
+      "sugar_g": "2–4（牛奶乳糖）",
+      "calories_kcal_range": "80–120",
+      "caffeine_mg_range": "100–150",
+      "health_rating": "佳",
+      "taiwan_context": "無糖卡布奇諾是台式連鎖咖啡館的優質選擇，奶泡提供口感，熱量相對低"
+    },
+    {
+      "id": "cof_004",
+      "type": "冰咖啡（加糖漿）",
+      "size_ml": 500,
+      "sugar_g_range": "25–45",
+      "calories_kcal_range": "130–220",
+      "warning": "咖啡糖漿（vanilla syrup、caramel syrup）每份約 20ml = 70–80 kcal，常加 2–3 份",
+      "health_rating": "注意糖量",
+      "taiwan_context": "台灣便利商店和咖啡館的冰咖啡加糖漿是高糖陷阱，一杯可能超過 40g 糖"
+    },
+    {
+      "id": "cof_005",
+      "type": "即溶咖啡（三合一）",
+      "sugar_g_per_packet_typical": "10–15",
+      "calories_kcal_per_packet": "80–120",
+      "caffeine_mg_per_packet": "40–70",
+      "fat_g": "2–4（奶精/植物性奶油）",
+      "health_concerns": "奶精（植脂末）通常為棕櫚油基底，飽和脂肪含量高；部分老配方含反式脂肪（台灣 2018 年起已限制）",
+      "health_rating": "不建議頻繁飲用",
+      "taiwan_context": "台灣辦公室三合一咖啡消費量仍高，建議改用無糖即溶黑咖啡（添加鮮奶替代奶精）以降低飽和脂肪攝取"
+    },
+    {
+      "id": "cof_006",
+      "type": "咖啡歐蕾（Coffee Au Lait）/ 鴛鴦奶茶",
+      "description": "台灣特色咖啡飲品：咖啡 + 奶茶 = 鴛鴦（香港傳入）",
+      "sugar_g_per_large_cup_range": "30–50",
+      "calories_kcal_range": "200–300",
+      "taiwan_context": "台灣香港風格鴛鴦飲品在茶餐廳普及，含糖量較高，偶爾享用為宜"
+    }
+  ],
+  "caffeine_reference": {
+    "daily_safe_limit_mg": 400,
+    "pregnancy_limit_mg": 200,
+    "comparative_sources": [
+      { "source": "美式黑咖啡（中杯 240ml）", "caffeine_mg": "100–180" },
+      { "source": "無糖包裝茶（500ml）", "caffeine_mg": "20–60" },
+      { "source": "Red Bull（250ml）", "caffeine_mg": "80" },
+      { "source": "可樂（330ml）", "caffeine_mg": "34" },
+      { "source": "黑巧克力（40g）", "caffeine_mg": "20–30" }
+    ]
+  }
+}

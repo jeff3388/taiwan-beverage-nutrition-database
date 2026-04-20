@@ -1,0 +1,93 @@
+{
+  "_meta": {
+    "title": "台灣飲料健康影響評估指南",
+    "description": "台灣常見飲料對血糖、體重、代謝的影響評估與選擇建議",
+    "version": "1.0.0",
+    "last_updated": "2026-04-17",
+    "primary_evidence": "Hu FB (2013) Am J Clin Nutr 98(4):1084-1090. PMID: 23966427",
+    "key_finding": "Meta-analysis（n > 170,000）：每日多一份含糖飲料與 2 型糖尿病風險增加 18–26% 相關"
+  },
+  "blood_glucose_impact": [
+    {
+      "beverage_type": "含糖飲料（手搖飲、果汁、汽水）",
+      "glycemic_impact": "極高",
+      "mechanism": "液態糖快速吸收，無固體食物的物理緩衝，血糖峰值比同等固體食物高 20–30%",
+      "evidence_grade": "A",
+      "pmid": "23966427",
+      "taiwan_context": "手搖全糖 700ml 飲用後約 30 分鐘血糖達峰，健康人血糖可上升 3–5 mmol/L（54–90 mg/dL）"
+    },
+    {
+      "beverage_type": "無糖茶類",
+      "glycemic_impact": "中性或輕微降低",
+      "mechanism": "茶多酚（EGCG）輕度抑制 α-澱粉酶，延緩同餐碳水化合物消化",
+      "evidence_grade": "B",
+      "pmid": "21115335",
+      "recommendation": "進餐時飲用無糖茶有助餐後血糖管理"
+    },
+    {
+      "beverage_type": "黑咖啡（無糖）",
+      "glycemic_impact": "急性：輕微升高胰島素阻抗；長期：降低 2 型糖尿病風險",
+      "nuance": "短期（急性）咖啡因可輕度降低胰島素敏感性，但長期（習慣性）咖啡飲用者 T2DM 風險顯著較低",
+      "evidence_grade": "A（長期觀察性研究 Meta-analysis）",
+      "pmid": "29167323"
+    }
+  ],
+  "beverage_ranking": {
+    "title": "台灣飲料健康排名（以體重與代謝影響）",
+    "tiers": [
+      {
+        "tier": 1,
+        "label": "自由飲用",
+        "beverages": ["白開水", "氣泡水（無添加）", "無糖包裝茶（綠茶/烏龍）", "無糖黑咖啡"],
+        "rationale": "零糖零熱量，或有正面代謝效益"
+      },
+      {
+        "tier": 2,
+        "label": "每日 1–2 份",
+        "beverages": ["無糖豆漿", "無糖優格（飲用型）", "無糖燕麥奶"],
+        "rationale": "含天然糖或微量添加糖，有蛋白質/鈣質等營養價值"
+      },
+      {
+        "tier": 3,
+        "label": "限量（每日 ≤ 1 份）",
+        "beverages": ["微糖包裝茶（< 15g 糖）", "無糖拿鐵（牛奶含乳糖）", "100% 純果汁（≤ 150ml）"],
+        "rationale": "有輕度糖分，但有其他營養價值"
+      },
+      {
+        "tier": 4,
+        "label": "偶爾（每週 ≤ 3 次）",
+        "beverages": ["少糖手搖飲（3 分甜）", "含糖咖啡飲品", "運動飲料（運動後）"],
+        "rationale": "含添加糖，但份量控制下可接受"
+      },
+      {
+        "tier": 5,
+        "label": "避免頻繁（每週 ≤ 1 次）",
+        "beverages": ["全糖手搖飲", "含糖果汁飲料（非 100%）", "能量飲料", "酒精飲料"],
+        "rationale": "高糖高熱量，長期頻繁攝取有明確代謝風險"
+      }
+    ]
+  },
+  "sugar_replacement_guide": {
+    "title": "台灣飲料含糖量替代計算",
+    "replacements": [
+      {
+        "replace_this": "全糖手搖珍奶 700ml（糖約 56g，熱量約 500 kcal）",
+        "with_this": "無糖包裝茶 + 鮮奶 200ml",
+        "savings_kcal": "約 350 kcal",
+        "savings_sugar_g": "約 53g",
+        "days_to_1kg_fat_loss": "22 天（若每天替換一次）"
+      },
+      {
+        "replace_this": "含糖拿鐵（中杯，糖包 + 奶精）160 kcal",
+        "with_this": "無糖美式咖啡 10 kcal",
+        "savings_kcal": "約 150 kcal",
+        "annual_savings_kcal": "54,750 kcal（每天一杯）≈ 7 kg 體脂"
+      },
+      {
+        "replace_this": "運動飲料 600ml（35g 糖，140 kcal）",
+        "with_this": "白開水 + 電解質錠（無糖）",
+        "appropriate_for": "非高強度運動（輕度活動無需補充運動飲料的糖分）"
+      }
+    ]
+  }
+}
