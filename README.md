@@ -56,6 +56,14 @@
 - **台灣衛生局飲料抽樣調查（2023）**：手搖飲含糖量實測數據
 - **NHANES-TW**：台灣國民飲料消費量調查
 
+## 相關工具（Interactive Tools）
+
+本資料庫的飲料熱量數據，已整合至 [MetaboLab](https://metabolab.tw) 的互動工具中：
+
+- 🧋 **[手搖飲熱量計算機](https://metabolab.tw/calculators/bubble-tea)**：計算台灣各種手搖飲的精確熱量、糖分與脂肪含量，涵蓋不同甜度、去冰和配料組合。
+- 📊 **[TDEE 計算機](https://metabolab.tw/calculators/tdee)**：了解飲料熱量在每日總熱量消耗中的占比，設定合理的飲料熱量預算（液態熱量不提供相應飽足感）。
+- 🔢 **[熱量換算工具](https://metabolab.tw/calculators/calorie-converter)**：快速換算各種飲料的熱量，比較全糖 / 半糖 / 無糖選擇的代謝差異。
+
 ## License
 
 MIT © taiwan-beverage-nutrition-database contributors
